@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Posty App</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Posty App</h1>
+      <p>Simple markdown blog with post list and new post form.</p>
+      <a class="button" href="/new">Add a new post</a>
+    </header>
+
+    <section class="posts">
+      <% if (posts.length === 0) { %>
+        <p>No posts yet. Add one!</p>
+      <% } %>
+
+      <% posts.forEach((post) => { %>
+        <article class="post-card">
+          <h2><a href="/post/<%= post.slug %>"><%= post.title %></a></h2>
+          <p><%= post.excerpt %></p>
+          <a href="/post/<%= post.slug %>">Read more</a>
+        </article>
+      <% }); %>
+    </section>
+  </main>
+</body>
+</html>

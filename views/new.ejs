@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>New Post | Posty App</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Create a New Post</h1>
+      <a href="/">← Back to posts</a>
+    </header>
+
+    <form action="/new" method="post" class="new-post-form">
+      <label>
+        Title
+        <input type="text" name="title" placeholder="Post title" required />
+      </label>
+
+      <label>
+        Markdown Content
+        <textarea name="content" rows="12" placeholder="Write markdown here..." required></textarea>
+      </label>
+
+      <button type="submit">Save Post</button>
+    </form>
+  </main>
+</body>
+</html>
